@@ -1,0 +1,17 @@
+﻿Case ID,Reset,Enable,Input A,Input B,Expected Output,Decision,Reason
+T01,0,0,0,0,0,Output LOW,Enable is disabled.
+T02,0,0,0,1,0,Output LOW,Enable is disabled.
+T03,0,0,1,0,0,Output LOW,Enable is disabled.
+T04,0,0,1,1,0,Output LOW,Enable is disabled.
+T05,0,1,0,0,0,Output LOW,Both inputs are LOW.
+T06,0,1,0,1,0,Output LOW,Input A is LOW.
+T07,0,1,1,0,0,Output LOW,Input B is LOW.
+T08,0,1,1,1,1,Output HIGH,Enable is active and both inputs are HIGH.
+T09,1,0,0,0,0,Output LOW,Reset is active; output is forced LOW.
+T10,1,0,0,1,0,Output LOW,Reset is active; output is forced LOW.
+T11,1,0,1,0,0,Output LOW,Reset is active; output is forced LOW.
+T12,1,0,1,1,0,Output LOW,Reset is active; output is forced LOW.
+T13,1,1,0,0,0,Output LOW,Reset is active; output is forced LOW.
+T14,1,1,0,1,0,Output LOW,Reset is active; output is forced LOW.
+T15,1,1,1,0,0,Output LOW,Reset is active; output is forced LOW.
+T16,1,1,1,1,0,Output LOW,Reset is active; output is forced LOW.
