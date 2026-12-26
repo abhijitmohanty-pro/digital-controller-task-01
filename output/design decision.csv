@@ -1,0 +1,7 @@
+﻿parameter,Decision,Reason,status
+signal encoding,"1=HIGH,0=LOW",values observed in data set,convention
+reset polarity,reset=1 as asserted,ouput is 0 for all reset=1,inferred
+enable behaviour,enable=0 as output disabled,ouput is 0 for all enable =0 cases,inferred
+clock requirements,No clock requirement,No clock field or state information provided,provisional
+reset timings,Not assumed,No timing information provided,unspecified
+output_behaviour,Y = R̄ · E · A · B,Matches all 16 records,inferred
