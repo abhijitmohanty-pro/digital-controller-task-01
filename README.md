@@ -20,9 +20,7 @@ Validation (validation/): Records the expected versus observed test outcomes and
 
 From the 16 rows (T01–T16) in input/practice-data.csv, the output is 1 only when reset = 0, enable = 1, input_a = 1, and input_b = 1 (row T08). In all other cases, the output is 0.
 
-$$
-\text{expected\_output} = (\neg \text{reset}) \land \text{enable} \land \text{input\_a} \land \text{input\_b}
-$$
+
 
 4. Basic Rules & Assumptions
 
