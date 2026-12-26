@@ -1,6 +1,3 @@
-﻿Digital Controller Task 01 — Validation Results,,,,,,,,,,
-Rule: output = (~reset) & enable & input_a & input_b | Missing inputs → FLAG_MISSING | Out-of-range (not 0 or 1) → INVALID_RANGE,,,,,,,,,,
-,,,,,,,,,,
 case_id,type,reset,enable,input_a,input_b,expected_output,observed_output,status,evidence,notes
 V01,Normal case,0,1,1,1,1,1,PASS,evidence/v01_normal_match.png,Matches T08 active AND condition
 V02,Missing-input case,0,1,,1,FLAG_MISSING,FLAG_MISSING,PASS,evidence/v02_missing_input_flag.png,input_a blank; not silently imputed to 0
