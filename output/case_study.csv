@@ -1,4 +1,0 @@
-case_id,type,reset,enable,input_a,input_b,expected_output,observed_output,status,evidence,notes
-V01,Normal case,0,1,1,1,1,1,PASS,evidence/v01_normal_match.png,Matches T08 active AND condition
-V02,Missing-input case,0,1,,1,FLAG_MISSING,FLAG_MISSING,PASS,evidence/v02_missing_input_flag.png,input_a blank; not silently imputed to 0
-V03,Constraint-violation case,0,1,2,1,INVALID_RANGE,INVALID_RANGE,PASS,evidence/v03_constraint_violation.png,"Violates 1-bit binary domain {0,1} on input_a"
