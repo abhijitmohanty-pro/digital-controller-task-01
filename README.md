@@ -20,9 +20,6 @@ Validation (validation/): Records the expected versus observed test outcomes and
 
 From the 16 rows (T01–T16) in input/practice-data.csv, the output is 1 only when reset = 0, enable = 1, input_a = 1, and input_b = 1 (row T08). In all other cases, the output is 0.
 
-$$
-\text{expected\_output} = (\neg \text{reset}) \land \text{enable} \land \text{input\_a} \land \text{input\_b}
-$$
 
 4. Basic Rules & Assumptions
 
@@ -36,58 +33,8 @@ Bad Data Policy: Missing or out-of-range values are flagged (FLAG_MISSING, INVAL
 
 5. Validation Results
 
-Summary of checks recorded in validation/validation_results.csv:
-
-test_id
-
-test_case
-
-expected
-
-observed
-
-pass_fail
-
-evidence
-
-T01
-
-Normal input
-
-1
-
-1
-
-PASS
-
-reset=0, enable=1, input_a=1, input_b=1 $\rightarrow$ 1 (matches T08)
-
-T02
-
-Missing or empty input
-
-FLAG_MISSING
-
-FLAG_MISSING
-
-PASS
-
-Blank input_a flagged, not set to 0
-
-T03
-
-Constraint violation
-
-INVALID_RANGE
-
-INVALID_RANGE
-
-PASS
-
-input_a=2 rejected (outside 0/1)
-
-6. Key Notes
-
-All checks cover 1-bit combinational logic only (no clock waveforms or timing delays).
-
-GitHub-friendly .csv and .md formats are used throughout for direct browser preview.
+| test_id | test_case | expected | observed | pass_fail | evidence |
+| :--- | :--- | :---: | :---: | :---: | :--- |
+| T01 | Normal input | 1 | 1 | PASS | `reset=0, enable=1, input_a=1, input_b=1` -> `1` (matches T08) |
+| T02 | Missing or empty input | FLAG_MISSING | FLAG_MISSING | PASS | Blank `input_a` flagged, not set to `0` |
+| T03 | Constraint violation | INVALID_RANGE | INVALID_RANGE | PASS | `input_a=2` rejected (outside 0/1) |
